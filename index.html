@@ -1724,7 +1724,7 @@
   <section id="xgboost" class="tab-panel" role="tabpanel">
     <h2>Overview</h2>
     <p>
-      XGBoost ("eXtreme Gradient Boosting", Chen and Guestrin, 2016) is a supervised ensemble method built on gradient boosting. As in the GradientBoosting tab, the model is a running sum of small trees, and each new tree is fit to the errors
+      XGBoost is a supervised ensemble method built on gradient boosting. As in the GradientBoosting tab, the model is a running sum of small trees, and each new tree is fit to the errors
       (the negative gradient of the loss) that the current model is still making. Plain gradient boosting only tries to make the loss smaller, so with enough rounds it keeps carving the training data into smaller pieces and overfits.
       XGBoost keeps the same additive idea but changes <i>what each tree optimizes</i> and <i>when to stop adding trees</i>.
     </p>
