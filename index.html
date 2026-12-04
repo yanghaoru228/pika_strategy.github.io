@@ -1582,7 +1582,7 @@
 
     <h2>Data Prep</h2>
     <p>Supervised learning needs labeled data. Each record must carry the correct answer (the label) so the model can learn which feature patterns go with which class, and the labeled data is split into a Training Set (to build the model) and a Testing Set (to test it).</p>
-    <p>The March 2025 snapshot (<a href="Data/modern_pkmn_cards_mar2025.csv">modern</a> and <a href="Data/vintage_pkmn_cards_mar2025.csv">vintage</a>) is used. The label is built from the market price:</p>
+    <p>The label is built from the market price:</p>
     <ul>
       <li><b>One price per card.</b> <code>MarketPrice</code> is the highest market price among a card's printings (Normal, Reverse Holofoil, Holofoil).</li>
       <li><b>Label.</b> <code>HighValue</code> = 1 if the market price is $\geq \$5$, otherwise 0. Just like the Regression and AdaBoost tabs, \$5 is roughly where a single card is worth pulling out of bulk.</li>
@@ -1590,8 +1590,6 @@
       <li><b>No leakage.</b> The price columns are used only to build the label. None of them is given to the model.</li>
     </ul>
     <img src="assets/gradientboost/raw_sample.png" alt="gradientboost_raw_sample" class="result-chart">
-    <p>The raw data before cleaning: text-heavy columns (attacks, subtypes), several price columns that are often blank, and dates stored as text.</p>
-
     <p>The features are built from the printed information on the card. The cleaned and labeled data that is used can be found <a href="Data/gradientboost_cleaned_data.csv">here</a>.</p>
     <table>
       <thead><tr><th>Feature</th><th>Built from</th><th>Meaning</th></tr></thead>
@@ -1631,17 +1629,6 @@
       Section 4 splits the data into training set and testing set. Section 5 tunes <code>GradientBoostingClassifier</code> over <code>learning_rate</code>, <code>n_estimators</code> and <code>max_depth</code> with 5-fold cross-validation on the training set.
       Section 6 tracks validation error tree by tree with <code>staged_predict</code>. Section 7 fits the final model and scores it on the testing set. Section 8 fits AdaBoost on the same split for comparison. Section 9 makes the Overview figures and Section 10 saves all metrics to <a href="Data/gradientboost_results.json">gradientboost_results.json</a>.
       The full tuning grid can be found <a href="Data/gradientboost_tuning.csv">here</a>.
-    </p>
-    <pre><code>grid = {"learning_rate": [0.01, 0.05, 0.1, 0.3, 0.5],
-        "n_estimators":  [50, 100, 300, 600],
-        "max_depth":     [1, 2, 3, 5]}
-cv = StratifiedKFold(5, shuffle=True, random_state=42)
-gs = GridSearchCV(GradientBoostingClassifier(random_state=42),
-                  grid, cv=cv, scoring="accuracy", n_jobs=-1)
-gs.fit(X_tr, y_tr)                                      # training set only
-
-gb = GradientBoostingClassifier(**gs.best_params_, random_state=42).fit(X_tr, y_tr)
-pred = gb.predict(X_te)                                 # testing set used once</code></pre>
 
     <h2>Results</h2>
     <p>On the 1,673 held-out test cards, <b>gradient boosting scored 91.8% accuracy</b>, (1339 + 196) / 1673. Always guessing "not High Value" would score 82.3%, so the model adds about 9.5 percentage points over that baseline and cuts the number of errors by more than half (from 296 to 138).</p>
