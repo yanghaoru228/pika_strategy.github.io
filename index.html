@@ -1960,6 +1960,110 @@ pred = model.predict(X_test)                                            # testin
     <p>In practical terms, XGBoost can be used as a three-way sorter for a new box of cards: Low straight to bulk, Mid worth a quick price lookup, and High worth pulling out and protecting.</p>
   </section>
 
+   <!-- ============================================= -->
+  <!-- TAB 11: Conclusion -->
+  <!-- ============================================= -->
+  <section id="conclusion" class="tab-panel" role="tabpanel">
+    <h2>Conclusion</h2>
+    <p>
+      <b>The big picture.</b> This project started from a simple question that every collector, seller and investor in Pokémon cards eventually asks: what makes one card worth a few cents and another worth hundreds of dollars?
+      To answer it, the prices of 6,691 cards were studied, from the original sets of 1999 to 2002 all the way to the newest sets of 2019 to 2025, using real marketplace prices from February and March of 2025.
+      For every card, only the things anyone can see by looking at it were considered: its rarity mark, how it was printed, when it came out, which Pokémon is on it, and how strong it is in the game.
+      The cards were then sorted into three easy-to-remember price groups: under one dollar, one to ten dollars, and ten dollars or more.
+      The main finding is encouraging. Using nothing but what is printed on a card, about 89 out of every 100 cards can be placed in the right price group.
+      Even better, when a card is placed in the wrong group, it almost always lands in the group right next door, so a card worth under a dollar is practically never mistaken for a ten-dollar card, or the other way around.
+      In other words, a card's value is not a mystery. Most of it is written on the card itself, for anyone who knows where to look.
+      At the same time, the last part of a card's value, the part that turns a nice card into a prized one, comes from things that are not printed on it at all.
+      The rest of this page explains which signs matter, which do not, and what a collector or investor can do with that knowledge.
+      Each finding below is shown in a simple picture, so the story can be followed without any special background.
+    </p>
+    <img src="assets/conclusion/out_of_100.png" alt="89 of 100 cards land in the right price group" class="result-chart">
+
+    <p>
+      <b>Most cards are worth very little, and a small group holds almost all the value.</b> More than six out of every ten cards studied sell for less than one dollar.
+      About one in four sells for between one and ten dollars, and only about one in nine sells for ten dollars or more.
+      The surprising part is how the money is spread out. If every card in this study were bought at once, the cards worth less than a dollar would make up only about 2 cents of every dollar spent, even though they are the large majority of the cards.
+      The small group of cards worth ten dollars or more would make up about 87 cents of every dollar.
+      This means that the Pokémon card market behaves a lot like a treasure hunt: most of what comes out of a pack is common, and nearly all of the value is concentrated in a few special cards.
+      For someone opening packs or buying a large box of loose cards, this is a reminder that the typical card is not where the value is.
+      It also explains why collectors spend so much time sorting: the goal is to find the handful of cards that matter and set them apart from the rest.
+      Knowing which signs point to those few cards is therefore far more useful than knowing the average price of a card.
+      The good news, as the next findings show, is that those signs are fairly easy to recognize once someone knows what to look for.
+      A collector who learns them can sort a stack of cards quickly and focus attention, protection and money on the small part of the stack that deserves it.
+    </p>
+    <img src="assets/conclusion/where_the_money_is.png" alt="share of cards and share of value in each price group" class="result-chart">
+
+    <p>
+      <b>Scarcity is the strongest sign of value: look at the rarity mark and the shine.</b> Every card carries a small rarity mark, and that mark turned out to be the clearest single clue to its price.
+      Only about 2 or 3 out of every 100 Common and Uncommon cards are worth ten dollars or more.
+      In contrast, about 60 out of 100 Illustration Rares and about 90 out of 100 Special Illustration Rares, the full-art cards with special artwork, are worth at least ten dollars.
+      Interestingly, some marks that sound impressive, such as "Double Rare" or "Ultra Rare", are rarely worth ten dollars, because these cards are printed in larger numbers than their names suggest.
+      A second, simple clue is how the card was printed. Many ordinary cards are made in a plain version and also in a shiny "reverse" version, while the most special cards are made only in a shiny version.
+      Fewer than 4 in 100 cards that also come in a plain version are worth ten dollars, and more than 9 in 10 of them sell for under a dollar.
+      Among cards that exist only as a shiny version, almost one in four is worth ten dollars or more.
+      Both clues point to the same idea: the fewer copies of a card that exist, the more people are willing to pay for it.
+      This matches the common advice given in the Introduction that rarity and print run matter, and it puts real numbers on that advice.
+      For a beginner, simply checking the rarity mark and whether a card is a shiny-only version is enough to set aside most of the cards that could be valuable.
+    </p>
+    <img src="assets/conclusion/rarity_mark.png" alt="chance that a card is worth 10 dollars or more by rarity mark" class="result-chart">
+
+    <p>
+      <b>Age matters a lot, and old cards are valuable even when they look ordinary.</b> Cards from the original sets released between 1999 and 2002 behave very differently from today's cards.
+      Almost half of the original cards studied are worth ten dollars or more, compared with fewer than one in ten of the cards from 2019 to 2025.
+      The difference is even clearer for the plainest cards. About one in three Common and Uncommon cards from the original sets is worth ten dollars or more, while not a single Common or Uncommon from the newer sets reaches that price.
+      A typical Common from the newer sets sells for about 16 cents, while a typical Common or Uncommon from the original sets sells for more than a dollar.
+      There are simple reasons for this. Old cards stopped being printed more than twenty years ago, many of them were played with, traded or lost, and clean copies become harder to find every year.
+      On top of that, many of today's buyers grew up with these first sets, so nostalgia adds demand to an already shrinking supply.
+      This also answers one of the questions from the Introduction, whether anything valuable hides among low-value cards: the answer is yes, but mainly among old cards.
+      A box of cheap modern cards is very unlikely to contain a hidden gem, while a box of old cards from a closet or a garage sale deserves a careful look.
+      Age does not replace rarity, but it adds value on top of it, so an old card with a special mark is the most promising kind of card of all.
+      For anyone sorting a collection, the release date printed at the bottom of a card, or the set symbol, is the second thing worth checking after the rarity mark.
+    </p>
+    <img src="assets/conclusion/printing_and_age.png" alt="chance of being worth 10 dollars or more by printing and by age" class="result-chart">
+
+    <p>
+      <b>How strong a card is in the game barely matters to its price.</b> Pokémon cards are also game pieces, and each one lists how tough it is (its hit points) and how much damage its attacks do.
+      It would be natural to expect that stronger cards are worth more, and at first glance they seem to be, because many of the strongest cards are also special, rare cards.
+      However, when cards of the same rarity are compared with each other, the stronger half is not worth more than the weaker half.
+      For example, the typical Illustration Rare with low hit points sells for about $12.56, and the typical one with high hit points sells for about $11.37.
+      The same pattern appears for Commons, Uncommons, Ultra Rares and every other group checked: strength makes almost no difference once the rarity is known.
+      This tells a clear story about who is buying. Most of the money in this market comes from collectors who care about scarcity, artwork and nostalgia, not from players looking for the strongest card.
+      A few cards can still rise in price for a short time when they become popular in tournaments, but this effect is small compared with rarity and age.
+      For an investor, this means that a card's game statistics are not a good reason to buy it.
+      For a seller, it means there is no need to spend time comparing hit points or attack numbers when pricing a collection.
+      The time is better spent on the signs that do matter: the rarity mark, the shine, the age, and, as the next finding shows, the Pokémon on the card.
+    </p>
+    <img src="assets/conclusion/strength_vs_price.png" alt="within the same rarity, stronger cards are not worth more" class="result-chart">
+
+    <p>
+      <b>What the card cannot tell you: favorite Pokémon and sudden jumps.</b> About one in four cards worth ten dollars or more looks, from its printed details, like a card worth only a few dollars.
+      What these cards usually have in common is a beloved Pokémon. An average Pokémon card has about a 12 in 100 chance of being worth ten dollars or more, but a Charizard card has about a 62 in 100 chance, an Umbreon card about 57 in 100, and a Pikachu card about 46 in 100.
+      The most expensive cards in this study show the same thing: the top three were two Umbreon cards, at about $1,728 and $1,595, and a Charizard from 2002 at about $1,199.
+      Popularity like this comes from the video games, the cartoon, childhood memories and online buzz, none of which is printed on the card.
+      Short-term price swings are even harder to predict. Between February and March of 2025, seven out of ten cards changed in price by less than one tenth, so for most cards a month is a quiet time.
+      Only 24 of the 6,691 cards, fewer than 1 in 200, at least doubled in price that month.
+      The most dramatic case was a Grimer card from 2002 that went from about 52 cents to about $43 in a single month, more than eighty times its earlier price.
+      Nothing about that card's rarity, age or strength could have warned of such a jump, which suggests it came from news, a sudden wave of interest, or simply a few unusual sales.
+      This is an important limit to keep in mind: the printed signs are excellent at telling which cards are valuable today, but they cannot reliably say which card will suddenly jump next month.
+      Spotting those cards early, the goal described in the Introduction, would require following the news, the games, and buyer interest over many months, not just looking at the card.
+    </p>
+    <img src="assets/conclusion/fan_favorites.png" alt="favorite Pokemon are much more likely to be worth 10 dollars or more" class="result-chart">
+    <img src="assets/conclusion/one_month_of_prices.png" alt="how prices changed from February to March 2025" class="result-chart">
+
+    <p>
+      <b>What to do with these findings.</b> For anyone opening packs, inheriting a collection or sorting cards from a garage sale, the results turn into a short checklist.
+      First, check the rarity mark: Illustration Rares and Special Illustration Rares should be set aside right away, because most of them are worth ten dollars or more, and so should Hyper Rares, about half of which reach that price.
+      Second, check whether the card is a shiny-only version, since cards that also come in a plain version are almost always worth less than a dollar.
+      Third, check the age: anything from the original sets of 1999 to 2002 deserves a closer look, even if it is a Common or an Uncommon.
+      Fourth, check the Pokémon: a Charizard, Umbreon, Pikachu or another fan favorite is far more likely to be valuable than an average card with the same mark.
+      A card that passes none of these checks can, with good confidence, go into the bulk box, while a card that passes two or more is worth looking up, protecting in a sleeve and, if it is in excellent condition, possibly sending for professional grading.
+      For investors, the findings suggest that buying a card simply because it is strong in the game, or because its rarity name sounds impressive, is not a sound plan.
+      The most dependable value comes from cards that combine several sources of demand at once, such as a rare, shiny-only card of a beloved Pokémon from an older set, because their value does not depend on a single trend.
+      It is also worth remembering the limits of this study: the prices come from one short moment in early 2025, they are everyday marketplace prices rather than prices for professionally graded cards, and markets can change quickly, so none of this is a guarantee or financial advice.
+      Still, the overall lesson is clear and practical: a card's value is mostly a matter of scarcity, age and popularity, and anyone who learns to read those few signs can sort cards almost as well as a careful expert.
+    </p>
+  </section>
+
 </main>
 
 <footer class="site-footer">
